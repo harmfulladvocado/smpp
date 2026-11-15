@@ -1,0 +1,219 @@
+.smpp-item-note-container {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  position: relative;
+  z-index: 5;
+}
+
+.smpp-item-note-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: var(--color-base01);
+  color: var(--color-text);
+  border: 1px solid var(--color-base02);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.smpp-item-note-badge:hover {
+  background: var(--color-base02);
+  border-color: var(--color-accent);
+}
+
+.smpp-note-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  color: var(--color-accent);
+}
+
+.smpp-note-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.smpp-item-note-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 220px;
+}
+
+.smpp-item-note-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  opacity: 0.4;
+  background: transparent;
+  border: 1px dashed var(--color-base02);
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.assignment__item:hover .smpp-item-note-add-btn,
+.planner-element:hover .smpp-item-note-add-btn,
+.volgende-vak-card:hover .smpp-item-note-add-btn,
+.smpp-item-note-add-btn:hover {
+  opacity: 1;
+}
+
+.smpp-item-note-add-btn:hover {
+  background: var(--color-base01);
+  border-color: var(--color-accent);
+  border-style: solid;
+}
+
+.smpp-item-note-editor {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  background: var(--color-base00);
+  border: 1px solid var(--color-accent);
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 105;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.smpp-item-note-input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid var(--color-base02);
+  background: var(--color-base01);
+  color: var(--color-text);
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  resize: vertical;
+  min-height: 48px;
+  outline: none;
+}
+
+.smpp-item-note-input:focus {
+  border-color: var(--color-accent);
+}
+
+.smpp-item-note-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.smpp-item-note-btn {
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.smpp-item-note-btn:hover {
+  opacity: 0.85;
+}
+
+.smpp-item-note-btn-save {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.smpp-item-note-btn-delete {
+  background: var(--color-red, #e05252);
+  color: #fff;
+}
+
+.smpp-item-note-btn-cancel {
+  background: var(--color-base02);
+  color: var(--color-text);
+}
+
+.planner-element.has-note-editor {
+  z-index: 105 !important;
+  overflow: visible !important;
+  height: auto !important;
+  min-height: 90px;
+}
+
+.glass .smpp-item-note-badge {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  background: color-mix(in srgb, var(--color-base01) 60%, transparent);
+}
+
+.glass .smpp-item-note-editor {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--color-base00) 80%, transparent);
+}
+
+.smpp-planner-detail-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.smpp-planner-note-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  opacity: 0.5;
+}
+
+.smpp-planner-note-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 180px;
+  resize: vertical;
+  border-radius: 8px;
+  border: 1px solid var(--color-base02);
+  background: var(--color-base00);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.smpp-planner-note-textarea:focus {
+  border-color: var(--color-accent);
+}
+
+.glass .smpp-planner-note-textarea {
+  background: color-mix(in srgb, var(--color-base00) 70%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}

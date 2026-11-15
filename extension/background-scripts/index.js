@@ -2760,6 +2760,14 @@
         await browser.storage.local.set(data);
         sendResponse({ success: true });
       }
+      if (message.action === "getTaskNotes") {
+        const data = await browser.storage.local.get("taskNotes");
+        sendResponse(data.taskNotes || {});
+      }
+      if (message.action === "setTaskNotes") {
+        await browser.storage.local.set({ taskNotes: message.notes });
+        sendResponse({ success: true });
+      }
       if (message.action === "getDataVersion") {
         let dataVersion = await browser.storage.local.get("dataVersion");
         console.log(dataVersion);
